@@ -10,6 +10,10 @@ A small, lightweight game written in micropython! To test your reaction time.
 
 ## Setup
 
+Install Micropython on the Pi Pico. Search up a tutorial on how to do that if you don't know how, and then come back here.
+
+After that, copy this repo or unzip it into your board.
+
 Pinout:
 - LCD GND pin → MC GND pin (obvi)
 - LCD VDD/VIN/5v pin → MC VSYS, VBUS, or 5V pin(s)
